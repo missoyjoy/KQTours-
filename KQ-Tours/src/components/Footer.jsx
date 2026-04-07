@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import {
   FaFacebookF,
   FaInstagram,
@@ -63,9 +64,9 @@ export default function Footer() {
               { id: 5, src: SouthAmerica, link: "/south-america" },
               { id: 6, src: Australia, link: "/australia" },
             ].map((img) => (
-              <a
+              <Link
                 key={img.id}
-                href={img.link}
+                to={img.link}
                 className="h-24 rounded overflow-hidden group cursor-pointer relative"
               >
                 <img
@@ -73,7 +74,7 @@ export default function Footer() {
                   alt={`Destination ${img.id}`}
                   className="w-full h-full object-cover rounded transform group-hover:scale-105 transition duration-300"
                 />
-              </a>
+              </Link>
             ))}
           </div>
         </div>
